@@ -127,3 +127,10 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Audio files generados por el asistente de voz
+*.wav
+*.mp3
+
+# Archivos específicos del lab/IDE Theia (si aplica)
+.theia/
